@@ -15,7 +15,7 @@ import (
 
 // NOTE: These values are provided via env vars at runtime.
 const (
-	azureModel = "gpt-5.1"
+	azureModel = "gpt-5.2"
 )
 
 var (

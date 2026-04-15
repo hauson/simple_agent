@@ -14,7 +14,7 @@ import (
 )
 
 const (
-	azureModel = "gpt-5.1"
+	azureModel = "gpt-5.2"
 )
 
 func azureChatCompletionsURL() string {
