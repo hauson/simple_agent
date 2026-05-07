@@ -14,7 +14,7 @@ import (
 )
 
 const (
-	azureModel = "gpt-5.2"
+	azureModel = "deepseek-v4-pro"
 )
 
 func azureChatCompletionsURL() string {

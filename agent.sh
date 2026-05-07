@@ -3,7 +3,7 @@ set -euo pipefail
 
 URL="${OPENAI_LLM_URL:-}"
 TOKEN="${OPENAI_LLM_TOKEN:-}"
-MODEL="gpt-5.2"
+MODEL="deepseek-v4-pro"
 MAX_STEPS=20
 MAX_IO_BYTES=20000
 

@@ -15,7 +15,7 @@ import (
 
 // NOTE: These values are provided via env vars at runtime.
 const (
-	azureModel = "gpt-5.2"
+	azureModel = "deepseek-v4-pro"
 )
 
 var (
